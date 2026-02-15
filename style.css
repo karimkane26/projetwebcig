@@ -1,0 +1,120 @@
+.logo{
+    width: 250px;
+}
+
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 10px 0;
+    box-shadow: 15px 5px 15px black;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li{
+    list-style: none;
+    
+}
+
+nav ul li a{
+    text-decoration: none;
+    
+}
+
+.icones{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+}
+/* bouton du header */
+.abonnement{
+    background-color: #31572c;
+    padding: 10px;
+    margin-right: 20px;
+    color: white;
+    border-radius: 5px;
+}
+
+.Hero{
+    margin-top: 20px;
+    display: flex;
+    
+}
+
+.text{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-left: 90px;
+}
+.p{
+    color: #90a955;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.tr{
+    width: 260px;
+}
+
+section .un {
+    width: 20%;
+    box-shadow: 15px 5px 15px black;
+    border-radius: 5px;
+
+}
+
+section .deux{
+    width: 70%;
+    box-shadow: 15px 5px 15px black;
+    /* border: none; */
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.agro{
+    display: flex;
+    margin-top: 10px;
+    justify-content: space-around;
+}
+
+.acheter{
+    background-color: #31572c;
+    padding: 15px 0;
+    width: 120px;
+    border-radius: 5px;
+    color: white;
+}
+
+.fa-star{
+    color: #90a955;
+}
+
+.produits {
+    box-shadow: 15px 5px 15px black;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    gap: 10px;
+}
+
+.galerie{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-around;
+    background-color: whitesmoke;
+}
